@@ -1,4 +1,4 @@
-# Client-Side Application
+# Revature Project Manager
 This is the Angular application that will serve as the client for a MSA back-end.
 
 # Objective
