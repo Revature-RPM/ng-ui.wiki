@@ -6,8 +6,8 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 
 # Modules and Functionality
 * [[Account Module]] -- provides a component related to the user's profile
-* Authentication Module -- provides login, logout, and registration logic and functionality
-* Core Module -- contains the application's models and services
-* Project Module -- provides the functionality to view and filter submitted projects as well as submit a new project
-* Shared Module -- provides modules and functionality used across the application, like the application navbar and logo
-* Zip-File-Explorer Module -- unpacks and displays the contents of a github zip file.
+* [[Authentication Module]] -- provides login, logout, and registration logic and functionality
+* [[Core Module]] -- contains the application's models and services
+* [[Project Module]] -- provides the functionality to view and filter submitted projects as well as submit a new project
+* [[Shared Module]] -- provides modules and functionality used across the application, like the application navbar and logo
+* [[Zip Module]] -- unpacks and displays the contents of a github zip file.
