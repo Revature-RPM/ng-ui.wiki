@@ -1,0 +1,1 @@
+This module contains a zip component and two pipes, a lex pipe and a line-number pipe.
