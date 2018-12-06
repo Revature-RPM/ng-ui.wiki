@@ -6,3 +6,7 @@ This module should be heavily documented; quite a few of us worked on this so wi
   <app-view-projects></app-view-projects>
 </div> 
 ```
+This is the approach I think we should take when documenting this module:
+* user-actions component and navbar component from the Shared module: Shawn
+* view-projects component and project-card component: Andrew and Yuki
+* project-submission component: Andrew and Shawn
