@@ -1,1 +1,15 @@
-This module contains a zip component and two pipes, a lex pipe and a line-number pipe.
+Module Structure
+# Zip File Explorer
+**   - zip.component**
+   **- lineNumber pipe; **
+   **- lex pipe;**
+
+***
+
+Zip File Explorer is a module to view zip Github codebases based on links in the project service from core modules.
+Additionally Zip File Explorer can open up local zip files of codebases.
+
+lineNumber pipe simply adds lines numbers to a string based on it line breaks. text display:   
+    hello \n world | lineNumber   becomes "   1 hello \n   2 world"
+
+Lex pipe parses text to properly display with highlighting based on token syntax. Lex pipe also converts <> into displayable elements for innerhtml cleaning. 
