@@ -1,5 +1,4 @@
-Module Structure
-# Zip File Explorer
+### Module Structure
    **zip.component
    lineNumber.pipe 
    lex.pipe**
