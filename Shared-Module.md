@@ -1,0 +1,1 @@
+The Shared module contains components and modules which are to be used by other modules in the application, such as components implementing the app's navbar and logo.
