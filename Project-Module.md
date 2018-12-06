@@ -14,7 +14,7 @@ This is the approach I think we should take when documenting this module:
 * project-submission component: Andrew and Shawn
 
 View Projects - list view to display projects from the project service 
-   Project-Card subcomponent project card and optional component to display projects as an easy to view card. current 
+   Project-Card subcomponent an optional component to display projects as an easy to view card. current 
    design does not use this component. takes in a project as a input. as such can be rapidly created in 
     <card ngFor-"project of projects"  :project> 
 
