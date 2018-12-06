@@ -1,0 +1,1 @@
+Explanation of how we used Jasmine and Karma in Angular application to implement testing.
