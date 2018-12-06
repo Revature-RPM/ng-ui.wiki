@@ -1,1 +1,1 @@
-Explantion of our approach to styling.
+Explanation of our approach to styling.
