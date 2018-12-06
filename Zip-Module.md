@@ -1,8 +1,8 @@
 Module Structure
 # Zip File Explorer
-**    zip.component**
-   ** lineNumber pipe; **
-   ** lex pipe;**
+   **zip.component**
+   **lineNumber pipe **
+   **lex pipe**
 
 ***
 
