@@ -9,8 +9,6 @@ Authentication Module contains the components for general authentication includi
 * Will send an observable containing Username and Password
 * Stores retrieved user in local storage
 
-### Screenshots
-
 ## Logout Component
 
 ### Features
@@ -29,5 +27,3 @@ Authentication Module contains the components for general authentication includi
   * Passwords must be at least 8 characters
 * Information is sent in an observable
 * After successful registration user is redirected to the Login page
-
-### Screenshots
