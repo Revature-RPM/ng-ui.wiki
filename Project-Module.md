@@ -56,10 +56,11 @@ Description of variables and functions of how each is utilized to create a dynam
   * an array that holds the columns of the table
 * `expandedProject`
   * a variable that holds either a particular project that wants to be expanded or null that shows no expanded project
-* 
-
-applyFilter
-nextImage
-previousImage
+* `applyFilter`
+  * a function that accepts an inputted string to filter the table
+* `nextImage`
+  * a function that increments `imagePage` which render the next index of the project's screenshot
+* `previousImage`
+  * a function that decrements `imagePage` which render the previous index of the project's screenshot 
 
 
