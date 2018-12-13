@@ -1,15 +1,11 @@
 Zip Module facilitates the viewing of Github repositories: allowing users to view project zip links from an s3 buckets. 
-
+Display source code with syntax highlighting similar to IDEs
 ### Module Structure
    **zip.component
    lineNumber.pipe 
    lex.pipe**
 
 ***
-
-Zip File Explorer is a module to view zip Github codebases based on links in the project service from core modules.
-Additionally Zip File Explorer can open up local zip files of codebases.
-
 **zip** is a component to open and render zip files. it uses JSZip to accomplish the unpacking of Zip files (generally passed as blobs). the resulting zip Object is unpacked and converted into plain text using a decoder.
 
 **lineNumber** pipe simply adds lines numbers to a string based on the string's line breaks. text display:   
