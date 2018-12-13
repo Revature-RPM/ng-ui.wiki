@@ -11,6 +11,8 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 * [[Project Module]] -- provides the functionality to view and filter submitted projects as well as submit a new project
 * [[Shared Module]] -- provides modules and functionality used across the application, like the application navbar and logo
 * [[Zip Module]] -- unpacks and displays the contents of a github zip file.
+* [[Routing]] -- an explanation of navigation within this Angular application.
+* [[Sass and Custom Theme]]
 
 # Current Branch to Clone
 The most up-to-date changes to this Angular application can be found in the **dev** branch.
