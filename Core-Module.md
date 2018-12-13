@@ -1,5 +1,7 @@
 # Models and Services
 
+Core features shared between all modules. including base models and services
+
 ### Models
 
 ***
