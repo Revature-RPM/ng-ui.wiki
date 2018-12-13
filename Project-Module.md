@@ -1,4 +1,4 @@
-provides the functionality to view and filter submitted projects as well as submit a new project
+Provides the functionality to view and filter submitted projects as well as submit a new project
 
 This module should be heavily documented; quite a few of us worked on this so will will have to coordinate who needs to write what. The home-page component encapsulates the navbar-component from the Shared module, the user-actions-component, and the view-projects component:
 ```html
@@ -15,12 +15,36 @@ This is the approach I think we should take when documenting this module:
 
 View Projects - list view to display projects from the project service 
 
-   Project-Card subcomponent an optional component to display projects as an easy to view card. current 
-   design does not use this component. takes in a project as a input. as such can be rapidly created in 
-    <card ngFor-"project of projects"  :project> 
-
 User Actions - sub navbar component to display a users current actions available based on if they are manager or normal user
 
 Project Submissions form component for submitting new projects. verifies inputs and accepts file uploads.
 
 Home Page component - template component to combine various components for display with future desgin to swap out components for different display types
+
+# View Project Component
+### HTML
+Leveraged several Angular Material classes in this component to display an attractive, consistent, functional web page for the user's dashboard page where he/she can view all of the submitted projects. The table can be sorted/filtered by any column that he/she desires. 
+
+The table displays a list of projects that are rendered from the database. The columns of the table provide a basic information about each project. These columns are the following: 
+* _Name_ = the project's name
+* _Batch_ = the batch that built the project
+* _Trainer_ = the trainer(s) who assigned the project
+* _Tech Stack_ = the technology stack used on the project
+* _Status_ = the status of the project whether the project is either 'Approved', 'Denied', or 'Pending' 
+
+If the user clicks on a particular project listed in the table, the row of the selected project will expand to view more detail about that project. In the expanded row, the user can now view:
+* _Screenshots_ = the project's screenshot(s), which can be viewed as a carousel
+* _Group Members_ = the list of group members that worked on the project
+* _Description_ = a description of the project
+* _Codebase_ = a button that is linked to viewing the project's codebase  
+
+A list of major Angular Material classes used in this component is the following: 
+* **MatTable**: Display a pre-designed table where the rendered data is shown
+* **MatSort**: Enable the rendered data in the table to be sorted by any column that the user selects
+* **MatFormField**: Display a form for the user to input data
+* **MatButton**: Display a button
+* **MatToolTip**: Display a visual hint breifly describing the button's purpose
+* **MatIcon**: Display a pre-designed icon
+
+### TypeScript
+ 
