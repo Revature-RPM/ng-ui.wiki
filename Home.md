@@ -7,12 +7,13 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 # Modules and Functionality
 * [[Account Module]] -- provides a component related to the user's profile
 * [[Authentication Module]] -- provides login, logout, and registration logic and functionality
-* [[Core Module]] -- contains the application's models and services
+* [[Core Module]] -- contains the application's models and services as well as the endpoints necessary to connect the client to the server
 * [[Project Module]] -- provides the functionality to view and filter submitted projects as well as submit a new project
-* [[Shared Module]] -- provides modules and functionality used across the application, like the application navbar and logo
+* [[Shared Module]] -- provides modules and functionality used across the application as well as the application navbar and logo
 * [[Zip Module]] -- unpacks and displays the contents of a github zip file.
 * [[Routing]] -- an explanation of navigation within this Angular application.
-* [[Sass and Custom Theme]]
+* [[Sass and Custom Theme]] -- information related to styling and the creation of RPM's custom color theme
+* [[Testing]] -- information related to testing with the Jasmine testing framework and the test runner Karma
 
 # Current Branch to Clone
 The most up-to-date changes to this Angular application can be found in the **dev** branch.
