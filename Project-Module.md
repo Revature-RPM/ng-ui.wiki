@@ -22,7 +22,7 @@ Project Submissions form component for submitting new projects. verifies inputs 
 Home Page component - template component to combine various components for display with future desgin to swap out components for different display types
 
 # View Project Component
-### HTML
+## HTML
 Leveraged several Angular Material classes in this component to display an attractive, consistent, functional web page for the user's dashboard page where he/she can view all of the submitted projects. The table can be sorted/filtered by any column that he/she desires. 
 
 The table displays a list of projects that are rendered from the database. The columns of the table provide a basic information about each project. These columns are the following: 
@@ -46,5 +46,20 @@ A list of major Angular Material classes used in this component is the following
 * **MatToolTip**: Display a visual hint breifly describing the button's purpose
 * **MatIcon**: Display a pre-designed icon
 
-### TypeScript
- 
+## TypeScript
+Description of variables and functions of how each is utilized to create a dynamic template:
+* `animations`
+  * In the @Component declarator, `animations` is implemented to enable the animation of each row to be in a state of either `collapsed` or `expanded`.
+* `dataSource`
+  * a MatTableDataSource variable that holds the source of the rendered projects grabbed from the service 
+* `displayedColumns`
+  * an array that holds the columns of the table
+* `expandedProject`
+  * a variable that holds either a particular project that wants to be expanded or null that shows no expanded project
+* 
+
+applyFilter
+nextImage
+previousImage
+
+
