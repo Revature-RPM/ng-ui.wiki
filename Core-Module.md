@@ -13,6 +13,7 @@ Core features shared between all modules. including base models and services
 
 ***
 
-* UserService: underlying service for managing login in user information. including information of the JWT
+* UserService: underlying service for managing login in user information, including information of the JWT
+  * Endpoints: stuff
 * ProjectService: service for retrieving, updating and viewing projects
 * JwtIntercepter: Http Interceptors for attaching the JWT token on requests
