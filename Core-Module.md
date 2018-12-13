@@ -14,7 +14,7 @@ Core features shared between all modules. including base models and services
 ***
 
 * UserService: underlying service for managing login in user information, including information of the JWT
-  * Allows for the Registration, Login functionality, and updating functionality of users
+  * Allows for the Registration, Login, Logout, and updating functionality of users
 * ProjectService: service for retrieving, updating and viewing projects
 * JwtIntercepter: Http Interceptors for attaching the JWT token on requests to our protected api endpoints
    * Ignores request to none service endpoints used by other aspects of the angular client
