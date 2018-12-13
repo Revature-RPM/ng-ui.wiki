@@ -1,3 +1,5 @@
+Zip Module facilitates the viewing of Github repositories: allowing users to view project zip links from an s3 buckets. 
+
 ### Module Structure
    **zip.component
    lineNumber.pipe 
