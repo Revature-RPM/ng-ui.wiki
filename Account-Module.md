@@ -28,7 +28,7 @@ In the **Profile** component, logged-in user is enabled to view and update his/h
  - **MatToolTip**: Display a visual hint of what a button does
  - **MatIcon**: Display a pre-design icon  
  - **MatFormField**: Display a form
- - MatInput : Display an input field
- - MatError : Display a visual hint of what a particular input field expects
+ - **MatInput**: Display an input field
+ - **MatError**: Display a visual hint of what a particular input field expects
 
 
