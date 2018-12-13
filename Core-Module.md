@@ -1,10 +1,11 @@
 # Models and Services
 
-Models:
+### Models
+
 User: interface of our user model
 Projects interface of our project model
 
-Services
+### Services
 
 UserService: underlying service for managing login in user information. including information of the JWT
 ProjectService: service for retrieving, updating and viewing projects
