@@ -122,3 +122,5 @@ When a project is submitted, all the data entered by a user is appended to form-
 </div>
 ```
 The dialog provides the ability to add individual group members or repo links. The content of the dialog is injected by the project-submission component depending on whether a new group member or repo link is to be provided. User input is bound to an interface field called `result`. When the dialog is closed, `[mat-dialog-close]="data.result"` will place the user's input into data.result to be referenced by the project-submission component.
+
+## TypeScript
