@@ -101,4 +101,7 @@ This class is heavily documented in the code, so this will provide a high-level 
 In order for a project to be submitted, all input fields must be entered by the user and the Github repository link must match the following pattern: `^(https:\/\/github\.com\/[^/]+\/[^/]+)`. This means all repo links need to be Github links which contain a Github username and a Github repository name -- `https://github.com/Github-username/Github-repository-name`. When the user enters the repo link in the input dialog provided, the input string is searched looking for a match. If there is a match at all and if the length of the match is equal to the length of the input string then the Github link is a valid link. Note that this does not determine if the Github link actually refers to a valid URL; it simply determines if the link provided by the user matches format specified by the regular expression.
 
 ### Input Dialog
-When the user clicks either the input to enter new group members or repository links, a dialog will appear which is meant to accept a single result at a time.
+When the user clicks either the input to enter new group members or repository links, a dialog will appear which is meant to accept a single result at a time. That individual result will then be placed in the groupMembers or zipLinks array for a Project object.
+
+### Project Submission
+When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a post request to the endpoint specified by the server.
