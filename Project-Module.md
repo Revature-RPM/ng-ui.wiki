@@ -9,7 +9,11 @@ This module contains the application's home page with the following complete and
 - [ ] An administrator can approve or deny projects (no admin functionality has been implemented).
 - [ ] A project can be deployed for live viewing by the client.
 
-This module should be heavily documented; quite a few of us worked on this so will will have to coordinate who needs to write what. The home-page component encapsulates the navbar-component from the Shared module, the user-actions-component, and the view-projects component:
+This page will give an overview of each component which implemented the completed functionality above.
+
+# home-page component
+
+The home-page component encapsulates the navbar-component from the Shared module, the user-actions-component, and the view-projects component:
 ```html
 <div id="home_page">
   <app-navbar></app-navbar>
