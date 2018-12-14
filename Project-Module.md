@@ -98,4 +98,4 @@ When this button is clicked, a hidden file input element is triggered by referen
 ## TypeScript
 This class is heavily documented in the code, so this will provide a high-level overview.
 ### Validation
-In order for a project to be submitted, all input fields must be entered by the user and the Github repository link must match the following pattern: `^(https:\/\/github\.com\/[^/]+\/[^/]+)`
+In order for a project to be submitted, all input fields must be entered by the user and the Github repository link must match the following pattern: `^(https:\/\/github\.com\/[^/]+\/[^/]+)`. This means all repo links need to be Github links which contain a Github username and a Github repository name -- https://github.com/Github-username/Github-repository-name.
