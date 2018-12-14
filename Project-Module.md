@@ -22,14 +22,6 @@ The home-page component encapsulates the navbar-component from the Shared module
 ```
 This is what the user will first see when they login to this application. The navbar component contains options for navigating back to this home page as well as an account icon to view the logged-in user's profile or logout. The view-projects component contains options for adding a project, viewing all projects or just a the logged-in user's projects, and the table of projects.
 
-View Projects - list view to display projects from the project service 
-
-User Actions - sub navbar component to display a users current actions available based on if they are manager or normal user
-
-Project Submissions form component for submitting new projects. verifies inputs and accepts file uploads.
-
-Home Page component - template component to combine various components for display with future desgin to swap out components for different display types
-
 # View Project Component
 ## HTML
 Leveraged several Angular Material classes in this component to display an attractive, consistent, functional web page for the user's dashboard page where he/she can view all of the submitted projects. The table can be sorted/filtered by any column that he/she desires. 
