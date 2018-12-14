@@ -77,4 +77,9 @@ This form contains multiple matInput elements styled using Angular Material. The
 ```
 * mat-form-field is a component meant to contain form input elements or form controls that are styled using Angular Material
 * matInput allows for an html input or textarea element to be used within the mat-form-field
-* [ngModelOptions]="{standalone:true}"
+* [ngModelOptions]="{standalone:true}": this isn't necessary if the name of the form control element is set; if the name of the element is not set, then setting ngModelOptions standalone to true is necessary for two-way binding.
+* all form controls are required for the form to be submitted
+* #name="ngModel": this creates a template variable containing information concerning the validity of the form control.
+* mat-error: an error message will appear if the form control is not valid or fails to conform to specified rules -- the user enters no information -- or if the control has not been modified at all.
+
+
