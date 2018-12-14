@@ -4,6 +4,16 @@ This is the Angular application that will serve as the client for a MSA back-end
 # Objective
 The purpose of this project is to enable Revature trainers to submit project 2 information for review by an administrator. Once approved, the project can be viewed by other users and edited as necessary. In a future sprint, an administrator will be able to add new administrators as well as deploy a project to production.
 
+# Complete and Incomplete Functionality
+- [x] A trainer can view a list of submitted projects.
+- [x] A trainer can  view a particular project's metadata.
+- [x] A trainer can filter projects by project name, trainer name, batch, stack, or status.
+- [x] A trainer can submit and then view a new project.
+- [x] A trainer can view the codebase for a particular project.
+- [ ] A trainer can edit a project that the trainer has submitted.
+- [ ] An administrator can approve or deny projects (no admin functionality has been implemented).
+- [ ] A project can be deployed for live viewing by the client.
+
 # Modules and Functionality
 * [[Account Module]] -- provides a component related to the user's profile
 * [[Authentication Module]] -- provides login, logout, and registration logic and functionality
