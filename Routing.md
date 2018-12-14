@@ -18,4 +18,4 @@
 
 ***
 ### Lazy Loading Modules
-* [Lazy loading modules](https://angular.io/guide/lazy-loading-ngmodules)
+* Read about it [here](https://angular.io/guide/lazy-loading-ngmodules)
