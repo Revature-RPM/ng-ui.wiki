@@ -105,3 +105,20 @@ When the user clicks either the input to enter new group members or repository l
 
 ### Project Submission
 When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a post request to the endpoint specified by the server.
+
+# Input Dialog Component
+## Template
+```html
+<h1 mat-dialog-title>{{ data.title }} </h1>
+<div mat-dialog-content>
+  <p>{{ data.questionType }}</p>
+  <mat-form-field>
+    <input id="userText" type="text" matInput [(ngModel)]="data.result">
+  </mat-form-field>
+</div>
+<div mat-dialog-actions>
+  <button mat-button (click)="onNoClick()">Cancel</button>
+  <button mat-button [mat-dialog-close]="data.result" cdkFocusInitial>Submit</button>
+</div>
+```
+The dialog provides the ability to add individual group members or repo links. The content of the dialog is injected by the project-submission component depending on whether a new group member or repo link is to be provided. User input is bound to an interface field called `result`. When the dialog is closed, `[mat-dialog-close]="data.result"` will place the user's input into data.result to be referenced by the project-submission component.
