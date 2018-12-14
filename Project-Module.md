@@ -104,7 +104,7 @@ In order for a project to be submitted, all input fields must be entered by the 
 When the user clicks either the input to enter new group members or repository links, a dialog will appear which is meant to accept a single result at a time. That individual result will then be placed in the groupMembers or zipLinks array for a Project object.
 
 ### Project Submission
-When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a post request to the endpoint specified by the server.
+When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a post request to the endpoint specified by the server. 
 
 # Input Dialog Component
 ## Template
@@ -131,4 +131,7 @@ The dialog provides the ability to add individual group members or repo links. T
 This code injects a reference to the dialog to be opened and closed in the project-submission component. By injecting `@Inject(MAT_DIALOG_DATA) public data: DialogData`, the user's input to the dialog can be returned and accessed.
 
 # Edit Project Component
-This functionality of our application currently is unable to work due to a CORS issue. 
+This functionality of our application currently is unable to work due to a CORS issue. The server is adding multiple headers to the response when only one is allowed. This will need to be addressed on the server to move forward. 
+
+## Template
+The template for the edit-project component follows the exact format as the project-submission component. The only difference is that there is no functionality to update the group members, screenshots, or github repo links
