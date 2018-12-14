@@ -10,9 +10,11 @@ The Karma test runner builds the application and runs the various test scenarios
 ## Test coverage 
 Test coverage spans most of the application ranging from general to specific tests such as:
 * Component Creation.
-     * All Components were tested for proper creation
-          * These scenarios check to see if the necessary modules are imported as well is if the necessary services are provided
+     * These scenarios check to see if the necessary modules are imported as well is if the necessary services are provided.
 * Form Validation.
+     * These scenarios test for valid as well as well as invalid forms.
 * Form Events.
-* Calls to service level utilizing Jasmine Spies.
+     * These scenarios simulate form event such as button click and form submissions.
+* Calls utilizing Jasmine Spies.
+     * Jasmine spies are used to track functions located in other parts of the code. Spies were used to test components that depend on a service, avoiding the need to actually calling the service’s methods to get a value. This helps keep our unit tests focused on testing the internals of the component itself instead of its dependencies.
 * Proper function execution.
