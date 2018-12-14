@@ -13,18 +13,14 @@ This page will give an overview of each component which implemented the complete
 
 # home-page component
 
-The home-page component encapsulates the navbar-component from the Shared module, the user-actions-component, and the view-projects component:
+The home-page component encapsulates the navbar-component from the Shared module and the view-projects component:
 ```html
 <div id="home_page">
   <app-navbar></app-navbar>
-  <app-user-actions></app-user-actions>
   <app-view-projects></app-view-projects>
 </div> 
 ```
-This is the approach I think we should take when documenting this module:
-* user-actions component and navbar component from the Shared module: Shawn
-* view-projects component and project-card component: Andrew and Yuki
-* project-submission component: Andrew and Shawn
+This is what the user will first see when they login to this application. The navbar component contains options for navigating back to this home page as well as an account icon to view the logged-in user's profile or logout. The view-projects component contains options for adding a project, viewing all projects or just a the logged-in user's projects, and the table of projects.
 
 View Projects - list view to display projects from the project service 
 
