@@ -10,8 +10,8 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 - [x] A trainer can filter projects by project name, trainer name, batch, stack, or status.
 - [x] A trainer can submit and then view a new project.
 - [x] A trainer can view the codebase for a particular project.
-- [x] A trainer can view all the trainer has submitted.
-- [ ] A trainer can edit a project that the trainer has submitted.
+- [x] A trainer can view all the projects that trainer has submitted.
+- [ ] A trainer can edit a project that trainer has submitted.
 - [ ] An administrator can approve or deny projects (no admin functionality has been implemented).
 - [ ] An administrator can approve edit requests.
 - [ ] An administrator can register other admins.
