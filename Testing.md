@@ -8,8 +8,10 @@ The Karma test runner builds the application and runs the various test scenarios
 
 
 ## Test coverage 
-spans most of the application ranging from general to specific tests such as:
+Test coverage spans most of the application ranging from general to specific tests such as:
 * Component Creation.
+     * All Components were tested for proper creation
+          * These scenarios check to see if the necessary modules are imported as well is if the necessary services are provided
 * Form Validation.
 * Form Events.
 * Calls to service level utilizing Jasmine Spies.
