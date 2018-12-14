@@ -66,4 +66,12 @@ Description of variables and functions of how each is utilized to create a dynam
 
 # Project Submission Component
 ## Template
-This form contains multiple matInput elements styled using Angular Material. The input elements are placed within mat-form-field tags and any input is bound to a Project object using Angular's two-way binding -- [(ngModel)]="projectToUpload.name".
+This form contains multiple matInput elements styled using Angular Material. The input elements are placed within mat-form-field tags and any input is bound to a Project object using Angular's two-way binding -- [(ngModel)]="projectToUpload.name". The format for all input elements is similar to the following:
+```html
+<mat-form-field class="example-full-width" appearance="outline">
+  <mat-label>Project Name</mat-label>
+  <mat-error *ngIf="!name.valid || name.pristine">Project name is required</mat-error>
+  <input id="project_name" name="projectName" type="text" matInput placeholder="Project Name" 
+         [(ngModel)]="projectToUpload.name" [ngModelOptions]="{standalone: true}" required #name="ngModel">
+</mat-form-field>
+```
