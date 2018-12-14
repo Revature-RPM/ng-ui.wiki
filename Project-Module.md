@@ -129,3 +129,6 @@ The dialog provides the ability to add individual group members or repo links. T
               @Inject(MAT_DIALOG_DATA) public data: DialogData) { }
 ```
 This code injects a reference to the dialog to be opened and closed in the project-submission component. By injecting `@Inject(MAT_DIALOG_DATA) public data: DialogData`, the user's input to the dialog can be returned and accessed.
+
+# Edit Project Component
+This functionality of our application currently is unable to work due to a CORS issue. 
