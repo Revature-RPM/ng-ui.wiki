@@ -5,5 +5,11 @@
 URLs:
 * [hostname] - Home
   * ProjectModule → HomePageComponent
+* [hostname]/account/:id - View/Edit Account
+  * AccountModule → ProfileComponent
 * [hostname]/auth/login - Login
   * AuthenticationModule → LoginComponent
+* [hostname]/auth/logout - Logout
+  * AuthenticationModule → LogoutComponent
+* [hostname]/auth/register - Registration
+  * AuthenticationModule → RegistrationComponent
