@@ -96,3 +96,6 @@ When this button is clicked, a hidden file input element is triggered by referen
 <input id="screenShots" name="screenShotFiles" #uploadScreenshots hidden type="file" (change)="onFileSelected($event)" accept="image/*" multiple required/>
 ```
 ## TypeScript
+This class is heavily documented in the code, so this will provide a high-level overview.
+### Validation
+In order for a project to be submitted, all input fields must be entered by the user and the Github repository link must match the following pattern: `^(https:\/\/github\.com\/[^/]+\/[^/]+)`
