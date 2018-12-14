@@ -75,3 +75,6 @@ This form contains multiple matInput elements styled using Angular Material. The
          [(ngModel)]="projectToUpload.name" [ngModelOptions]="{standalone: true}" required #name="ngModel">
 </mat-form-field>
 ```
+* mat-form-field is a component meant to contain form input elements or form controls that are styled using Angular Material
+* matInput allows for an html input or textarea element to be used within the mat-form-field
+* [ngModelOptions]="{standalone:true}"
