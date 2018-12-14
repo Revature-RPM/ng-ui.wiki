@@ -82,4 +82,16 @@ This form contains multiple matInput elements styled using Angular Material. The
 * #name="ngModel": this creates a template variable containing information concerning the validity of the form control.
 * mat-error: an error message will appear if the form control is not valid or fails to conform to specified rules -- the user enters no information -- or if the control has not been modified at all.
 
-
+The fields to enter group member names and Github repository links are readonly and trigger a dialog when clicked. Repo links must be of the format: https://github.com/github-username/github-repository-name for Project 2 links. The following button gives users the ability to enter multiple screenshots:
+```html
+<!-- This button triggers the file input to be clicked by referencing its template variable, uploadScreenshots -->
+<button id="buttonScreenshotTrigger" mat-flat-button color="accent" (click)="uploadScreenshots.click()">Choose Project Screenshots: </button>
+<span *ngFor="let screenshot of projectToUpload.screenShots"> 
+      <span> {{ screenshot.name }} </span>
+</span>
+```
+When this button is clicked, a hidden file input element is triggered by referencing its template variable, #uploadScreenshots, and invoking its click method.
+```html
+ <!-- Hidden file input used to retrieve project screenshots -->
+<input id="screenShots" name="screenShotFiles" #uploadScreenshots hidden type="file" (change)="onFileSelected($event)" accept="image/*" multiple required/>
+```
