@@ -11,7 +11,7 @@ This module contains the application's home page with the following complete and
 
 This page will give an overview of each component which implemented the completed functionality above.
 
-# home-page component
+# Home Page Component
 
 The home-page component encapsulates the navbar-component from the Shared module and the view-projects component:
 ```html
@@ -23,7 +23,7 @@ The home-page component encapsulates the navbar-component from the Shared module
 This is what the user will first see when they login to this application. The navbar component contains options for navigating back to this home page as well as an account icon to view the logged-in user's profile or logout. The view-projects component contains options for adding a project, viewing all projects or just a the logged-in user's projects, and the table of projects.
 
 # View Project Component
-## HTML
+## Template
 Leveraged several Angular Material classes in this component to display an attractive, consistent, functional web page for the user's dashboard page where he/she can view all of the submitted projects. The table can be sorted/filtered by any column that he/she desires. 
 
 The table displays a list of projects that are rendered from the database. The columns of the table provide a basic information about each project. These columns are the following: 
@@ -64,4 +64,6 @@ Description of variables and functions of how each is utilized to create a dynam
 * `previousImage`
   * a function that decrements `imagePage` which render the previous index of the project's screenshot 
 
-
+# Project Submission Component
+## Template
+This form contains multiple matInput elements styled using Angular Material. The input elements are placed within mat-form-field tags and any input is bound to a Project object using Angular's two-way binding -- [(ngModel)]="projectToUpload.name".
