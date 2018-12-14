@@ -7,7 +7,7 @@ Unit tests were implemented by testing various scenarios, following the behavior
 The Karma test runner builds the application and runs the various test scenarios, defined within a components spec.ts file, and displays the results(pass/fail/errors) on the web browser at the URL localhost:9876.
 
 
-## Test coverage 
+## Test Coverage 
 Test coverage spans most of the application ranging from general to specific tests such as:
 * Component Creation.
      * These scenarios check to see if the necessary modules are imported as well is if the necessary services are provided.
