@@ -95,3 +95,4 @@ When this button is clicked, a hidden file input element is triggered by referen
  <!-- Hidden file input used to retrieve project screenshots -->
 <input id="screenShots" name="screenShotFiles" #uploadScreenshots hidden type="file" (change)="onFileSelected($event)" accept="image/*" multiple required/>
 ```
+## TypeScript
