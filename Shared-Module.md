@@ -4,4 +4,4 @@ The Shared module contains components and modules which are to be used by other 
 Default template element to display as the nav bar for the website. includes redirect to 'profile' and 'home'
 
 ## App Logo
-'the home button' for Navbar, for use in other areas where a home button is appropiate. contains the logo of RPM.
+'the home button' for Navbar, for use in other areas where a home button is appropriate. contains the logo of RPM.
