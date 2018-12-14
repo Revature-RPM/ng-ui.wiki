@@ -80,7 +80,7 @@ This form contains multiple matInput elements styled using Angular Material. The
 * [ngModelOptions]="{standalone:true}": this isn't necessary if the name of the form control element is set; if the name of the element is not set, then setting ngModelOptions standalone to true is necessary for two-way binding.
 * all form controls are required for the form to be submitted
 * #name="ngModel": this creates a template variable containing information concerning the validity of the form control.
-* mat-error: an error message will appear if the form control is not valid or fails to conform to specified rules -- the user enters no information -- or if the control has not been modified at all.
+* mat-error: an error message will appear if the form control is not valid or fails to conform to specified rules -- such as the repo link being invalid -- or if the control has not been modified at all.
 
 The fields to enter group member names and Github repository links are readonly and trigger a dialog when clicked. Repo links must be of the format: https://github.com/github-username/github-repository-name for Project 2 links. The following button gives users the ability to enter multiple screenshots:
 ```html
