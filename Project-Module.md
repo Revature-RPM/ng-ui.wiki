@@ -1,9 +1,12 @@
 This module contains the application's home page with the following complete and incomplete functionality:
 
-- [x] A trainer can view a list of submitted projects
-- [x] A trainer can  view a particular project's metadata
-- [x] A trainer can filter projects by project name, trainer name, batch, stack, or status
-- [ ] An administrator can approve or deny projects (no admin functionality has been implemented)
+- [x] A trainer can view a list of submitted projects.
+- [x] A trainer can  view a particular project's metadata.
+- [x] A trainer can filter projects by project name, trainer name, batch, stack, or status.
+- [x] A trainer can submit and then view a new project.
+- [x] A trainer can view the codebase for a particular project.
+- [ ] A trainer can edit a project.
+- [ ] An administrator can approve or deny projects (no admin functionality has been implemented).
 - [ ] A project can be deployed for live viewing by the client.
 
 This module should be heavily documented; quite a few of us worked on this so will will have to coordinate who needs to write what. The home-page component encapsulates the navbar-component from the Shared module, the user-actions-component, and the view-projects component:
