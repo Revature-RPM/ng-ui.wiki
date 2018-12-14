@@ -93,7 +93,7 @@ In order for a project to be submitted, all input fields must be entered by the 
 When the user clicks either the input to enter new group members or repository links, a dialog will appear which is meant to accept a single result at a time. That individual result will then be placed in the groupMembers or zipLinks array for a Project object.
 
 ### Project Submission
-When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a post request to the endpoint specified by the server. 
+When a project is submitted, all the data entered by a user is appended to form-data using key/value pairs. This is simply for the convenience of sending file input as form-data and not as JSON. When all the data is appended to the form-data, it is sent as a http post request to the endpoint specified by the server. 
 
 # Input Dialog Component
 ## Template
@@ -126,3 +126,4 @@ This functionality of this component currently is unable to work due to a CORS i
 The template for the edit-project component follows the exact format as the project-submission component. The only difference is that there is no functionality to update the group members, screenshots, or github repo links.
 
 ## TypeScript
+After a project is retrieved by id in ngOnInit(), it is assigned to a Project object which is bound to input fields in the template. The project information can then be submitted as long as all form fields contain information. Project information can be sent as JSON when making the http put request since we aren't currently updating group members, screenshots, or repo links.
