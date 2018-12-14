@@ -1,4 +1,4 @@
-Tests were done using the Jasmine testing framework and the test runner tool Karma.
+Tests were done using the Jasmine testing framework and the Karma test runner tool.
 
 ## Jasmine 
 Unit tests were implemented by testing various scenarios, following the behavior driven development process. Currently there exists a wide range of scenarios checking the functionality of the authorization and the profile components respectively. 
