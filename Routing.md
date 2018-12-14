@@ -1,4 +1,4 @@
-## URLs:
+### URLs
 * [hostname]/account/:id - View/Edit Account
   * AccountModule → ProfileComponent
 * [hostname]/auth/login - Login
@@ -15,3 +15,7 @@
   * ProjectModule → EditProjectComponent
 * [hostname]/project_submission - Submit Project
   * ProjectModule → ProjectSubmissionComponent
+
+***
+### Lazy Loading Modules
+* Stuff
