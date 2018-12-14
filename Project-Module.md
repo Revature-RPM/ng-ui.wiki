@@ -128,3 +128,4 @@ The dialog provides the ability to add individual group members or repo links. T
   constructor(public dialogRef: MatDialogRef<ProjectSubmissionComponent>,
               @Inject(MAT_DIALOG_DATA) public data: DialogData) { }
 ```
+This code injects a reference to the dialog to be opened and closed in the project-submission component. By injecting `@Inject(MAT_DIALOG_DATA) public data: DialogData`, the user's input to the dialog can be returned and accessed.
