@@ -31,7 +31,7 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 * [[Testing]] -- information related to testing with the Jasmine testing framework and the test runner Karma
 
 # Completed Project Workflow
-![Revature Project Manager Workflow](https://photos.google.com/photo/AF1QipO5wBfgLOyd2I2_qvWhRttdoR3WnTj2bpmhBrLU)
+![RPM Workflow](https://photos.google.com/photo/AF1QipO5wBfgLOyd2I2_qvWhRttdoR3WnTj2bpmhBrLU)
 
 # Current Branch to Clone
 The most up-to-date changes to this Angular application can be found in the **dev** branch.
