@@ -135,6 +135,9 @@ $my-app-theme: mat-light-theme($my-theme-primary, $my-theme-accent, $my-theme-wa
 
 # src/styles.scss
 ```sass
+@import 'theme.scss';
+...
+
 .my-theme {
     @include angular-material-theme($my-app-theme);
 }
