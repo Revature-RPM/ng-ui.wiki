@@ -1,7 +1,7 @@
 We used the css extension Sass for styling to have access to reusable variables as well as the option to share styles using inheritance. [Learn more about sass](https://sass-lang.com/guide).
 
 # Custom Theme
-Angular has built-in themes which can simply be imported into the src/styles.css to use throughout an Angular application:
+Angular has built-in themes which can simply be imported into the src/styles.scss to use throughout an Angular application:
 ```
 deeppurple-amber.css
 indigo-pink.css
