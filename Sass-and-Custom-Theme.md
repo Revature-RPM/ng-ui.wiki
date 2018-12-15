@@ -17,6 +17,8 @@ However, using a custom theme provides flexibility to design an application usin
 
 theme.scss is then imported into the application's global sass file, src/styles.scss where it is made available throughout the application by means of a class, `.my-theme`.
 
+[More about custom themes](https://material.angular.io/guide/theming).
+
 # src/theme.scss
 ```sass
 @import '~@angular/material/theming';
