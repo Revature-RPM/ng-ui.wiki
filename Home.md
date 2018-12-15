@@ -30,5 +30,8 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 * [[Sass and Custom Theme]] -- information related to styling and the creation of RPM's custom color theme
 * [[Testing]] -- information related to testing with the Jasmine testing framework and the test runner Karma
 
+# Completed Project Workflow
+![Revature Project Manager Workflow](https://ibb.co/F5csJvY)
+
 # Current Branch to Clone
 The most up-to-date changes to this Angular application can be found in the **dev** branch.
