@@ -14,9 +14,9 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 - [x] A trainer can edit a project that trainer has submitted.
 - [x] A non-administrator can only view approved projects.
 - [x] An administrator can approve or deny projects (no admin functionality has been implemented).
-- [ ] An administrator can filter by pending edit requests.
+- [x] An administrator can filter by pending edit requests.
 - [x] An administrator can approve edit requests.
-- [ ] An administrator can register other admins.
+- [x] An administrator can register other admins.
 - [ ] A project can be deployed for live viewing by the client.
 
 # Modules and Functionality
