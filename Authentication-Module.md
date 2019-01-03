@@ -26,4 +26,4 @@ Authentication Module contains the components for general authentication includi
   * Passwords are validated to match each other for verification they spelled it correctly.
   * Passwords must be at least 8 characters
 * Information is sent in an observable
-* After successful registration user is redirected to the Login page
+* After successful registration user is automatically logged in.
