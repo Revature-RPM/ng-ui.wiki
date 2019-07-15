@@ -14,7 +14,7 @@ The ProjectGridPageComponent is the project display view. The components are all
 
 ### It is comprised of the following elements:
 
-![](https://ibb.co/T05rW43)
+![The Image](https://ibb.co/T05rW43)
 
 1.  ProjectListComponent
   * 
