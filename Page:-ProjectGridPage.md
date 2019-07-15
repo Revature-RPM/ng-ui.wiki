@@ -13,7 +13,7 @@ The ProjectGridPageComponent is the project display view. The components are all
 
 2.  **ProjectInfoComponent**
     1. This component is responsible for displaying project metatdata. 
-    2. It subscribes to the ProjectService.currentProject taking its initial value and updating as needed via an observable.
+    2. It subscribes to the ProjectService.currentProject taking its initial value and updating as needed via an observable.  
     *. The actual displaying of the project screenshots is currently non-functional. Instead working off of an array of screenshots randomly pulled on load from an external API.
 3.  **NgxCarouselComponent**
     1. This component is responsible for showing the associated screenshots for the current project.
