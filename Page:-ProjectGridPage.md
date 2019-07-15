@@ -7,7 +7,7 @@ The ProjectGridPageComponent is the project display view. The components are all
 ### It is comprised of the following elements:
 
 1.  ProjectListComponent
- * 
+  * 
 2.  ProjectInfoComponent
 3.  NgxCarouselComponent
 4.  ProjectDescriptionComponent
