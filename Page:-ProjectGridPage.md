@@ -9,14 +9,16 @@ The ProjectGridPageComponent is the project display view. The components are all
 ![The Image](https://i.ibb.co/JpPC3vJ/Project-Viewer.png)
 
 1.  **ProjectListComponent**
-    1. Erhmagerd 
-    2. Oh My Glob 
+    1. This updates the currently shown projects on the left of the Project Page (src/app/components/pages/project). If you provide a string of user you get that users specific project. 
+
 2.  **ProjectInfoComponent**
-    1. Erhmagerd  
-    2. Oh My Glob  
+    1. This component is responsible for displaying project metatdata. 
+    2. It subscribes to the ProjectService.currentProject taking its initial value and updating as needed via an observable.
+    *. The actual displaying of the project screenshots is currently non-functional. Instead working off of an array of screenshots randomly pulled on load from an external API.
 3.  **NgxCarouselComponent**
-    1. Erhmagerd  
-    2. Oh My Glob   
+    1. This component is responsible for showing the associated screenshots for the current project.
+    2. It receives its payload from an array of URL Strings called "avatars" which, when loaded, will be cycled through every few seconds based upon the timeout you set at the top.
+ 
 4.  **ProjectDescriptionComponent**
     1. Erhmagerd  
     2. Oh My Glob
