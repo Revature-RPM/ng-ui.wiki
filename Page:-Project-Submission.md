@@ -30,7 +30,7 @@ Currently, if the user removes a file and sequentially try to add the same one b
 This method is bound to the submission of the form. All the data from the form is placed as a key-value pairs into a FormData object. This FormData object is then sent to the project service or communication with the server.
 
 # edit-dialog.component.ts
-(not sure what this does)
+(information on the edit-dialog.component)
 
 ## **addItem(e)**
 This method stores the user input values in the list of items if they do not contain falsey values. This method is only called whenever the user presses Enter or clicks the (+) button in the user interface. Also, this method includes a regular expression that validates Github URL input, which should contain the domain, user name, and repository name.
