@@ -2,3 +2,8 @@
 * [[Routing|Routing]]
 * [[Sass and Custom Theme|Sass and Custom Theme]]
 * [[Testing|Testing]]
+* [[Auth Login|Page: Auth Login]]
+* [[Project Submission|Page: Project Submission]]
+* [[Project Grid Page|Page: ProjectGridPage]]
+* [[Side Nav Component|Page: Side Nav Component]]
+* [[Update Form|Page: UpdateForm]]
