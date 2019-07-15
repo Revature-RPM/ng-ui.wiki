@@ -6,3 +6,4 @@
 * **[[submitform | Page:-Project-Submission]]**  --->  *ProjectSubmissionPageComponent*
 * **updateform**  --->  *ProjectEditComponent* 
 * **profile**          --->  *ProfileComponent*
+* **[[Side Nav Component | Page: Side Nav Component]]** ---> *SideNavComponent*
