@@ -18,7 +18,7 @@ The ProjectGridPageComponent is the project display view. The components are all
 3.  **NgxCarouselComponent**
     1. This component is responsible for showing the associated screenshots for the current project.
     2. It receives its payload from an array of URL Strings called "avatars" which, when loaded, will be cycled through every few seconds based upon the timeout you set at the top.
-    *. This component is not fully functional. Not loading the associated screenshot URLs into the avatars array and instead randomly selecting a series of images on load of the component from an external API.
+>This component is not fully functional. Not loading the associated screenshot URLs into the avatars array and instead >randomly selecting a series of images on load of the component from an external API.
  
 4.  **ProjectDescriptionComponent**
     1. Erhmagerd  
