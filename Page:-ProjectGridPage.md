@@ -21,5 +21,4 @@ The ProjectGridPageComponent is the project display view. The components are all
 >This component is not fully functional. Not loading the associated screenshot URLs into the avatars array and instead >randomly selecting a series of images on load of the component from an external API.
  
 4.  **ProjectDescriptionComponent**
-    1. Erhmagerd  
-    2. Oh My Glob
+    1. This component is responsible for showing the description of the project as plain text.
