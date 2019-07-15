@@ -1,9 +1,9 @@
 # Routing
 
 * **[[auth/login | Page:-Auth-Login]]**    --->   *LoginRegisterPageComponent*
-* **projects**       --->   *ProjectGridPageComponent*
-* **projects/1**    --->   *ProjectGridPageComponent*
+* **[[projects | Page: ProjectGridPage]]**       --->   *ProjectGridPageComponent*
+* **[[projects/1 | Page: ProjectGridPage]]**    --->   *ProjectGridPageComponent*
 * **[[submitform | Page:-Project-Submission]]**  --->  *ProjectSubmissionPageComponent*
-* **updateform**  --->  *ProjectEditComponent* 
-* **profile**          --->  *ProfileComponent*
+* **[[updateform | Page: UpdateForm]]**  --->  *ProjectEditComponent* 
+* **[[profile | Page: Profile]]**          --->  *ProfileComponent*
 * **[[Side Nav Component | Page: Side Nav Component]]** ---> *SideNavComponent*
