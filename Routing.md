@@ -1,21 +1,8 @@
-### URLs
-* [hostname]/account/:id - View/Edit Account
-  * AccountModule → ProfileComponent
-* [hostname]/auth/login - Login
-  * AuthenticationModule → LoginComponent
-* [hostname]/auth/logout - Logout
-  * AuthenticationModule → LogoutComponent
-* [hostname]/auth/register - Registration
-  * AuthenticationModule → RegistrationComponent
-* [hostname]/codebase - View Codebase
-  * ZipFileExplorerModule → ZipComponent
-* [hostname]/home - Home
-  * ProjectModule → HomePageComponent
-* [hostname]/:id/edit - Edit Project
-  * ProjectModule → EditProjectComponent
-* [hostname]/project_submission - Submit Project
-  * ProjectModule → ProjectSubmissionComponent
+# Routing
 
-***
-### Lazy Loading Modules
-* Read about it [here](https://angular.io/guide/lazy-loading-ngmodules)
+**[auth/login]**    --->   *LoginRegisterPageComponent*
+**projects**       --->   *ProjectGridPageComponent*
+**projects/1**    --->   *ProjectGridPageComponent*
+**submitform**  --->  *ProjectSubmissionPageComponent*
+**updateform**  --->  *ProjectEditComponent*
+**profile**          --->  *ProfileComponent*
