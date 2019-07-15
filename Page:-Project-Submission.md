@@ -1,5 +1,8 @@
-# Project Submission
 This page, as the name implies, is used to submit projects into the **RPM** database.
+
+## It is accessed by:
+
+## It is comprised of:
 
 ## **openEditableDialog(e)**
 
