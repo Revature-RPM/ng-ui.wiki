@@ -17,7 +17,8 @@ The ProjectGridPageComponent is the project display view. The components are all
 ![The Image](https://i.ibb.co/JpPC3vJ/Project-Viewer.png)
 
 1.  ProjectListComponent
-  * 
+  1. Erhmagerd
+  2. Oh My Glob.  
 2.  ProjectInfoComponent
 3.  NgxCarouselComponent
 4.  ProjectDescriptionComponent
