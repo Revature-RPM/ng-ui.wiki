@@ -1,3 +1,13 @@
-# ProjectGridPage works!
+The ProjectGridPageComponent is the project display view. The components are all organized in the page using CSS Grid.
 
-The ProjectGridPageComponent is the project display view. It is called by the 'projects' endpoint is hit. This component contains NgxCarouselComponent (the slideshow of project screenshots), ProjectDescriptionComponent, ProjectInfoComponent, and ProjectListComponent. These components are all organized in the page using CSS Grid.
+### It is accessed by:
+* This page is returned after logging in to the Revature Project Manager
+* Alternatively assuming you have a valid session you can reach each this page by hitting the **projects** endpoint.
+
+### It is comprised of the following elements:
+
+1.  ProjectListComponent
+ * 
+2.  ProjectInfoComponent
+3.  NgxCarouselComponent
+4.  ProjectDescriptionComponent
