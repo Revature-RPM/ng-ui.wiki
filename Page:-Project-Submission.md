@@ -29,7 +29,6 @@ Currently, if the user removes a file and sequentially try to add the same one b
 ## **submitForm()**
 This method is bound to the submission of the form. All the data from the form is placed as a key-value pairs into a FormData object. This FormData object is then sent to the project service or communication with the server.
 
- 
 # edit-dialog.component.ts
 (not sure what this does)
 
