@@ -1,0 +1,1 @@
+SidenavComponent is the root component. All other components and <router-outlet> reside within SidenavComponent. The NavMenuComponent is contained within the <mat-sidenav> tags, which represents the sidenav "drawer," and then the toolbar (which is not a component) and the <router-outlet> exist within <mat-sidenav-content>.
