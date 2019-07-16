@@ -1,6 +1,7 @@
 This page, as the name implies, is used to submit projects into the **RPM** database.
 
 ## It is accessed by:
+You can reach this component by activating the sidebar and clicking on "Submit a Project"
 
 ## It is comprised of:
 
