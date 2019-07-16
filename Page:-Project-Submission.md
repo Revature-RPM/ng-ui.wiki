@@ -4,6 +4,8 @@ This page, as the name implies, is used to submit projects into the **RPM** data
 
 ## It is comprised of:
 
+![The Image](https://i.ibb.co/JpPC3vJ/Project-Viewer.png)
+
 ## **openEditableDialog(e)**
 
 This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is populated in the groupMembers array.
