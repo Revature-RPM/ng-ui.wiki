@@ -4,7 +4,7 @@ This page, as the name implies, is used to submit projects into the **RPM** data
 
 ## It is comprised of:
 
-![The Image](https://i.ibb.co/JpPC3vJ/Project-Viewer.png)
+![The Image](https://i.ibb.co/mvCzLSJ/Submit-Project.png)
 
 ## **openEditableDialog(e)**
 
