@@ -1,1 +1,8 @@
-SidenavComponent is the root component. All other components and <router-outlet> reside within SidenavComponent. The NavMenuComponent is contained within the <mat-sidenav> tags, which represents the sidenav "drawer," and then the toolbar (which is not a component) and the <router-outlet> exist within <mat-sidenav-content>.
+This icon gives you access to quick navigation from anywhere in the website. 
+
+## It is accessed by:
+You can reach this by clicking the hamburger icon in the upper left hand corner of the screen. This icon is part of the HUD and is therefore reachable anywhere on the website.
+
+## It is comprised of:
+
+![The Image](https://i.ibb.co/VM7T60g/Sidebar.png)
