@@ -2,6 +2,8 @@ This page is responsible for allowing end users to Garner new JWTs and RPMrefres
 
 ### It is comprised of the following elements:
 
+![The Image](https://i.ibb.co/b282sH4/Login-Page.png)
+
 * Login
   * Login component takes in a username and password and checks to see if user exists. If  
 user exists, user is successfully logged in. Validation includes not letting user hit  
