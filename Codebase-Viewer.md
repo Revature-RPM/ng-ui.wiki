@@ -12,10 +12,14 @@ All three should be added to the package.json file, but can be installed separat
 * `npm i highlightjs`
 * `npm i highlight.js`
 
+Code is downloaded as .zip files retrieved from AWS S3 Buckets. The URLs for these .zip files are stored in the project database.
+
 ### [JSZip](https://stuk.github.io/jszip/)
 
 JavaScript library for programmatically opening, building, and managing .zip files.
 See the website for a discussion of the API and usage examples.
+
+This technology is leveraged in breaking apart the downloaded .zip file for display and selection
 
 ### [ngx-highlightjs](https://www.npmjs.com/package/ngx-highlightjs)
 
@@ -36,6 +40,8 @@ To change the selected theme, alter the line:
 For available languages and themes see the 
 [documentation](https://highlightjs.readthedocs.io/en/latest/api.html) page
 
+This technology is used in the codeview window to formatting and displaying code.
+
 ### [highlightjs](https://www.npmjs.com/package/highlightjs)
 ### [highlight.js](https://www.npmjs.com/package/highlight.js)
 
@@ -44,15 +50,3 @@ For available languages and themes see the
 ## Languages
 
 Included languages are listed in `app-module.ts`, as stated above.  Additionally, the file extension must be added to the array of `goodTypes` in `codebase.component.ts` to prevent the filetype to be filtered during directory structure scanning.
-
-
-
-
-
-
-
-
-
-
-
-
