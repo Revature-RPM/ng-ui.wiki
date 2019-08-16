@@ -9,7 +9,7 @@ The ProjectGridPageComponent is the project display view. The components are all
 ![The Image](https://i.ibb.co/JpPC3vJ/Project-Viewer.png)
 
 1.  **ProjectListComponent**
-    1. This updates the currently shown projects on the left of the Project Page (src/app/components/pages/project). If you provide a string of user you get that users specific project. 
+    1. This updates the currently shown projects on the left of the Project Page (src/app/components/pages/project). If you provide a user's userId, you get that users submitted projects. 
 
 2.  **ProjectInfoComponent**
     1. This component is responsible for displaying project metatdata. 
