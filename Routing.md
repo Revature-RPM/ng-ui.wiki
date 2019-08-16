@@ -1,10 +1,10 @@
 # Routing
 
-* **[[auth/login | Page:-Auth-Login]]**    --->   *LoginRegisterPageComponent*
-* **[[projects  --  projects/{userId} | Page: ProjectGridPage]]**       --->   *ProjectGridPageComponent*
-* **[[submitform | Page:-Project-Submission]]**  --->  *ProjectSubmissionPageComponent*
-* **[[updateform | Page: UpdateForm]]**  --->  *ProjectEditComponent* 
-* **[[profile | Page: Profile]]**          --->  *ProfileComponent*
-* **[[codebase | Page: Codebase]]**          --->  *CodebaseComponent*
-* **[[adminchangeroles | Page: AdminChangeRoles]]**          --->  * AdminChangeRolesComponent*
-* **[[projects/pending | Page: ProjectsPendingApprovalPage]]**          --->  * ProjectsPendingApprovalPageComponent*
+* **[[adminchangeroles | AdminChangeRoles]]** ---> *AdminChangeRolesComponent*
+* **[[auth/login | Page:-Auth-Login]]** ---> *LoginRegisterPageComponent*
+* **[[codebase | Codebase]]** ---> *CodebaseComponent*
+* **[[profile | Page: Profile]]** ---> *ProfileComponent*
+* **[[projects  --  projects/1 | Page: ProjectGridPage]]** ---> *ProjectGridPageComponent*
+* **[[projects/pending | ProjectsPending]]** ---> *ProjectsPendingApprovalPageComponent*
+* **[[submitform | Page:-Project-Submission]]** ---> *ProjectSubmissionPageComponent*
+* **[[updateform | Page: UpdateForm]]** ---> *ProjectEditComponent* 
