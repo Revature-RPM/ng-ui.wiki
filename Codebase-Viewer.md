@@ -51,6 +51,10 @@ This technology is used in the codeview window to formatting and displaying code
 
 Included languages are listed in `app-module.ts`, as stated above.  Additionally, the file extension must be added to the array of `goodTypes` in `codebase.component.ts` to prevent the filetype to be filtered during directory structure scanning.
 
+## Known Issues
+
+For some reason, during the process of downloading and preparing a .zip file, the JavaScript `localStorage` object is alterted. This results in the removal of the user, projects, and jwt elements. To prevent/fix this, the current solution is to save the elements of `localStorage` before calling starting the process and then restoring them after. 
+
 ## Future Work
 
 Future work on the codebase viewer could include making the viewer work for multiple .zip files on a single project.
