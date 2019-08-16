@@ -27,7 +27,7 @@ For example:
 
 `import typescript from 'highlight.js/lib/languages/typescript';`
 
-Then add the imported language to the object returned from the hljsLanguages function.
+Then add the imported language to the object returned from the `hljsLanguages` function.
 
 To change the selected theme, alter the line: 
 
