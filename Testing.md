@@ -17,7 +17,7 @@ The default test runner (Karma) runs on Google Chrome using port: 9876. If you n
 
 
 ## Test Entry Files 
-The Angular-cli configuration of karma uses the file “test.ts” as the entry point of the tests for the application. You might not to change anything in this file. 
+The Angular-cli configuration of Karma uses the file “test.ts” as the entry point of the tests for the application. You might not need to change anything in this file. 
 
 
 ## Test Files 
@@ -35,3 +35,11 @@ Test coverage spans most of the application ranging from general to specific tes
 * Calls utilizing Jasmine Spies.
      * Jasmine spies are used to track functions located in other parts of the code. Spies were used to test components that depend on a service, avoiding the need to actually calling the service’s methods to get a value. This helps keep our unit tests focused on testing the internals of the component itself instead of its dependencies.
 * Proper function execution.
+
+
+## Resources
+Following are the links to some great Angular unit testing tutorials:
+1. https://angular.io/guide/testing
+2. https://www.youtube.com/watch?v=o7N5JyhvKIY  
+3. https://medium.com/frontend-fun/angular-unit-testing-jasmine-karma-step-by-step-e3376d110ab4
+
