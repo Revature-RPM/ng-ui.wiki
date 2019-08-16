@@ -17,6 +17,10 @@ When approving a pending edit request as an admin, method inside of the `project
 
 Current Solution: The approveProject() method should delete the original version of the project and save the edited version of the project. The original project is saved inside of the edited project with the variable oldProject. This allows you to get the original project by its id and delete it from the approved projects list. 
 
+**5.** Submit a project returns improper error
+When submitting a new project, if link to GitHub repository is incorrect, project submission will fail and return an error saying, “Internal Server Error!”
+ 
+    Current Solution: Change error to be reflective of user trying to input improper GitHub repository. Change method implementation for openSnackBar listed within project-submission-page component. 
 
 
 
