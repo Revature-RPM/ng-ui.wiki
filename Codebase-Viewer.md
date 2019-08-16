@@ -12,7 +12,7 @@ All three should be added to the package.json file, but can be installed separat
 * `npm i highlightjs`
 * `npm i highlight.js`
 
-Code is downloaded as .zip files retrieved from AWS S3 Buckets. The URLs for these .zip files are stored in the project database.
+Code is downloaded as .zip files retrieved from AWS S3 Buckets. The URLs for these .zip files are stored in the project database and downloaded on page load.
 
 ### [JSZip](https://stuk.github.io/jszip/)
 
