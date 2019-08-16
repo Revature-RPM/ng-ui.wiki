@@ -1,6 +1,6 @@
 # Routing
 
-* **[[adminchangeroles | AdminChangeRoles]]** ---> *AdminChangeRolesComponent*
+* **adminchangeroles** ---> *AdminChangeRolesComponent*
 * **[[auth/login | Page:-Auth-Login]]** ---> *LoginRegisterPageComponent*
 * **[[codebase | Codebase-Viewer]]** ---> *CodebaseComponent*
 * **[[profile | Page: Profile]]** ---> *ProfileComponent*
