@@ -2,7 +2,7 @@
 * [[Routing|Routing]]
 * [[Testing|Testing]]
 * [[Auth Login|Page: Auth Login]]
-* [[Codebase Viewer|Page: codebase-viewer]
+* [[Codebase Viewer|Page: codebase-viewer]]
 * [[Project Grid Page|Page: ProjectGridPage]]
 * [[Project Submission|Page: Project Submission]]
 * [[Sass and Custom Theme|Sass and Custom Theme]]
