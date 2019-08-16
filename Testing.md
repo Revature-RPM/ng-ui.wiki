@@ -1,14 +1,14 @@
 ## Default Testing Tools 
-Tests were done using the Jasmine testing framework and the Karma test runner which are the default testing tools in an Angular project. Meaning, they are already setup if Angular-cli is used to create an Angular project. 
+Tests were done using the Jasmine testing framework and the Karma test runner which are the default testing tools in an Angular project. Meaning, they are already set up if Angular-CLI is used to create an Angular project. 
 
 
-## Angular-cli  
-As a precondition to run a test on an angular project using Jasmine and Karma, the Angular-cli should have already been installed. If you don’t have the Angular-cli already installed, run the following command in your command line: 
-npm install -g @angular/cli 
+## Angular-CLI 
+As a precondition to run a test on an angular project using Jasmine and Karma, the Angular-CLI should have already been installed. If you don’t have the Angular-CLI already installed, run the following command in your command line: 
+npm install -g @angular/CLI 
 
 
 ## How to Run Tests 
-If the Angular-cli is already installed, navigate to the project root folder and run the following command to activate the testing mode in the project: 
+If the Angular-CLI is already installed, navigate to the project root folder and run the following command to activate the testing mode in the project: 
 ng test 
 
 
@@ -17,11 +17,11 @@ The default test runner (Karma) runs on Google Chrome using port: 9876. If you n
 
 
 ## Test Entry Files 
-The Angular-cli configuration of Karma uses the file “test.ts” as the entry point of the tests for the application. You might not need to change anything in this file. 
+The Angular-CLI configuration of Karma uses the file “test.ts” as the entry point of the tests for the application. You might not need to change anything in this file. 
 
 
 ## Test Files 
-Angular-cli creates a template test file (with extension: spec.ts) for each component where you can add your actual test cases. If you have not used Angular-cli to create the component, you need to create the test file (with extension: spec.ts) manually. 
+Angular-CLI creates a template test file (with extension: spec.ts) for each component where you can add your actual test cases. If you have not used Angular-CLI to create the component, you need to create the test file (with extension: spec.ts) manually. 
 
 
 ## Test Coverage 
@@ -42,4 +42,3 @@ Following are the links to some great Angular unit testing tutorials:
 1. https://angular.io/guide/testing
 2. https://www.youtube.com/watch?v=o7N5JyhvKIY  
 3. https://medium.com/frontend-fun/angular-unit-testing-jasmine-karma-step-by-step-e3376d110ab4
-
