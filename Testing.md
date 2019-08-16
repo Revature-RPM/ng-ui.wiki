@@ -1,7 +1,7 @@
 Tests were done using the Jasmine testing framework and the Karma test runner tool.
 
 ## Jasmine 
-Unit tests were implemented by testing various scenarios, following the behavior-driven development process. Currently, there exists a wide range of scenarios checking the functionality of the authorization and the profile components respectively. 
+Unit tests were implemented by testing various scenarios, following the behavior-driven development process. Currently, there exists a wide range of scenarios checking the functionality of the authorization and the profile components respectively.
 
 ## Karma
 The Karma test runner builds the application and runs the various test scenarios, defined within a components spec.ts file, and displays the results(pass/fail/errors) on the web browser at the URL localhost:9876.
