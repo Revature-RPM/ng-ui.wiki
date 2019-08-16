@@ -50,3 +50,9 @@ This technology is used in the codeview window to formatting and displaying code
 ## Languages
 
 Included languages are listed in `app-module.ts`, as stated above.  Additionally, the file extension must be added to the array of `goodTypes` in `codebase.component.ts` to prevent the filetype to be filtered during directory structure scanning.
+
+## Future Work
+
+Future work on the codebase viewer could include making the viewer work for multiple .zip files on a single project.
+Currently, the project object includes an array of projectURLs, of which only first is downloaded and displayed.
+For a meta-repo or other multiple .zip project, this solution would be inadequate.
