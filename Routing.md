@@ -3,8 +3,8 @@
 * **adminchangeroles** ---> *AdminChangeRolesComponent*
 * **[[auth/login | Page:-Auth-Login]]** ---> *LoginRegisterPageComponent*
 * **[[codebase | Codebase-Viewer]]** ---> *CodebaseComponent*
-* **[[profile | Page: Profile]]** ---> *ProfileComponent*
+* **profile** ---> *ProfileComponent*
 * **[[projects | Page: ProjectGridPage]]** ---> *ProjectGridPageComponent*
-* **[[projects/pending | ProjectsPending]]** ---> *ProjectsPendingApprovalPageComponent*
+* **projects/pending** ---> *ProjectsPendingApprovalPageComponent*
 * **[[submitform | Page:-Project-Submission]]** ---> *ProjectSubmissionPageComponent*
 * **[[updateform | Page: UpdateForm]]** ---> *ProjectEditComponent* 
