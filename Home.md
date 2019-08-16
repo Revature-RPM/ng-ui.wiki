@@ -36,14 +36,4 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 * [[Update Form|Page: UpdateForm]] -- for editing previously-submitted projects
 
 # Current Branch to Clone
-The most up-to-date changes to this Angular application can be found in the **dev** branch.
-
-
-
-
-
-
-
-
-
-
+Current version of this application can be found in the **dev** branch.
