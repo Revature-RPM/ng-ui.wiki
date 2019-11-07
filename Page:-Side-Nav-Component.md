@@ -4,18 +4,9 @@ This icon gives you access to quick navigation from anywhere in the website.
 You can reach this by clicking the hamburger icon in the upper left hand corner of the screen. This icon is part of the HUD and is therefore reachable anywhere on the website.
 
 ## It is comprised of:
+The sidenav component is implemented using [Angular Material Sidenav](https://material.angular.io/components/sidenav/overview) component. This component consists in a container that encapsulates the content inside of the sidebar and the content in the main area of the page. The menu in the sidebar is encapsulated inside of the **nav-menu** component. The main content of the page is formed by the toolbar and the router-outlet tag.
 
-![The Image](https://i.ibb.co/VM7T60g/Sidebar.png)
-
-1. **The RPM Logo**
-2. **List of Routes**
-    1. **All Users -** When active this will allow admins to view all users. This link should only be viewable by admins.
-    2. **View Projects -** A dropdown menu which allows you to view projects in two distinct formats.
-        1. **Your Projects -** Allows for viewing of projects specific to the currently logged in user.
-        2. **All Projects -** Fetches a list of all projects from the database.
-    3. **Profile -** When functional this link will allow the user to view their current user information.
-    4. **Logout -** Calls the logout function. Removing the JWT, rpmRefreshToken, and and user object from the cache.
-
-
+### The nav-menu component
+The nav-menu component contains the logic for displaying the menu options according with the type of user that is currently using the application. There are three types of users, the logged out user, the regular logged in user and the admin. Each of these users have a different menu associated with them, and those menus can be found at the 'src/app/utils/menus.ts'. As the application grows and new features are implemented, those menus should be updated in order to create new options for those users. PLEASE, DO NOT ADD *ngIf in the templates for new options. Whenever new options are required, add those to the menu variables in 'src/app/utils/menus.ts'. Following those rules, the template of this component will remain static and no further changes will be necessary.
 
 
