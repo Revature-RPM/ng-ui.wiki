@@ -13,7 +13,8 @@ Withing the project-submission-page.component.ts file, at the top of the class f
 
 ## **openEditableDialog(e)**
 
-This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is checked by a replace method that will remove all "," and make all multiple spaces single spaces, in the groupMembers array. In this method there is a loop that pulls out each valid value and places it into a new array, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run ```openEditableDialog(e)``` it will give you a ```this.projectToUpload.groupMembers``` that holds the singe space value regardless of exiting the method. But after the use of ```goodArray``` being the value sent to the .groupMembers that bug went away. 
+This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is checked by a replace method that will remove all commas, make all multiple spaces into single spaces, and using trim() before sending it to the groupMembers array.
+In this method there is a loop that pulls out each valid value and places it into a new array before sending it on, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run ```openEditableDialog(e)``` it will give you a ```this.projectToUpload.groupMembers``` that holds the singe space value regardless of exiting the method. But after the use of ```goodArray``` being the value sent to the .groupMembers that bug went away. 
 
 ## **onFileSelected(e, inputfield)**
 
@@ -38,6 +39,7 @@ Currently, if the user removes a file and sequentially try to add the same one b
 
 ## **submitForm()**
 This method is bound to the submission of the form. All the data from the form is placed as a key-value pairs into a FormData object. This FormData object is then sent to the project service or communication with the server.
+Before the file is sent to the project service each of the input data in the form is checked to ensure if each of the users inputs are correct. Should a problem arise a string will be constructed that will be sent to the snackbar as an error notification. It will then path out of the method to not send wrong or dangerous data.
 
 # edit-dialog.component.ts
 This form is used to edit a project for the purposes of updating it. Accessed via the 
