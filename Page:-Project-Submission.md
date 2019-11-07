@@ -14,7 +14,8 @@ Withing the project-submission-page.component.ts file, at the top of the class f
 ## **openEditableDialog(e)**
 
 This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is checked by a replace method that will remove all commas, make all multiple spaces into single spaces, and using trim() before sending it to the groupMembers array.
-In this method there is a loop that pulls out each valid value and places it into a new array before sending it on, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run ```openEditableDialog(e)``` it will give you a ```this.projectToUpload.groupMembers``` that holds the singe space value regardless of exiting the method. But after the use of ```goodArray``` being the value sent to the .groupMembers that bug went away. 
+
+In this method there is a loop that pulls out each valid value from the subscribed result, and places it into a new array before sending it on. This was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run ```openEditableDialog(e)``` it will give you a ```this.projectToUpload.groupMembers``` that holds the singe space value regardless of exiting the method. But after the use of ```goodArray``` being the value sent to the .groupMembers that bug went away. 
 
 ## **onFileSelected(e, inputfield)**
 
