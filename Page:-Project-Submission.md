@@ -7,9 +7,13 @@ You can reach this component by activating the sidebar and clicking on "Submit a
 
 ![The Image](https://i.ibb.co/mvCzLSJ/Submit-Project.png)
 
+## **Input Validators**
+
+Withing the project-submission-page.component.ts file, at the top of the class form controllers are instantiated along with their start value and their input validation requirements. adding and/or changing these validators can be done with syntax from this resource. https://angular.io/api/forms/Validators
+
 ## **openEditableDialog(e)**
 
-This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is populated in the groupMembers array. In this method there is a loop that pulls out each valid value and places it into a new array, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run openEditableDialog(e) it will give you a this.projectToUpload.groupMembers that holds the singe space value.
+This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is populated in the groupMembers array. In this method there is a loop that pulls out each valid value and places it into a new array, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run ```openEditableDialog(e)``` it will give you a ```this.projectToUpload.groupMembers``` that holds the singe space value even without touching its variable. but after the use of ```goodArray``` being the value sent to the .groupMembers that bug went away. 
 
 ## **onFileSelected(e, inputfield)**
 
