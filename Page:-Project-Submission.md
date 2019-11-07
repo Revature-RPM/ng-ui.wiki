@@ -9,7 +9,7 @@ You can reach this component by activating the sidebar and clicking on "Submit a
 
 ## **Input Validators**
 
-Withing the project-submission-page.component.ts file, at the top of the class form controllers are instantiated along with their start value and their input validation requirements. adding and/or changing these validators can be done with syntax from this resource. https://angular.io/api/forms/Validators
+Within the project-submission-page.component.ts file, at the top of the class form controllers are instantiated along with their start value and their input validation requirements. adding and/or changing these validators can be done with syntax from this resource. https://angular.io/api/forms/Validators
 
 ## **openEditableDialog(e)**
 
@@ -40,6 +40,7 @@ Currently, if the user removes a file and sequentially try to add the same one b
 
 ## **submitForm()**
 This method is bound to the submission of the form. All the data from the form is placed as a key-value pairs into a FormData object. This FormData object is then sent to the project service or communication with the server.
+
 Before the file is sent to the project service each of the input data in the form is checked to ensure if each of the users inputs are correct. Should a problem arise a string will be constructed that will be sent to the snackbar as an error notification. It will then path out of the method to not send wrong or dangerous data.
 
 # edit-dialog.component.ts
