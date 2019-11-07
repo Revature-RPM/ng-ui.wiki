@@ -9,7 +9,7 @@ You can reach this component by activating the sidebar and clicking on "Submit a
 
 ## **openEditableDialog(e)**
 
-This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is populated in the groupMembers array.
+This method opens the dialog defined in the edit-dialog component, which is decided by the field id of which the user accesses this method from, using If/Else statements. After the dialog is closed, the user’s updated data is populated in the groupMembers array. In this method there is a loop that pulls out each valid value and places it into a new array, this was added to avoid a bizarre bug. The bug being where if the new group member name is a single space, even if you do not path to ```this.projectToUpload.groupMembers``` and not change its value, the next time you run openEditableDialog(e) it will give you a this.projectToUpload.groupMembers that holds the singe space value.
 
 ## **onFileSelected(e, inputfield)**
 
