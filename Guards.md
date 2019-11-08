@@ -1,6 +1,6 @@
 # Guards
 
-[Angular Guards] (https://angular.io/guide/router#milestone-5-route-guards) are interfaces used to protect routes. Certain routes should only be accessed by admins or by registered users. Guards help to modularize the authentication of the user for accessing specific routes inside of the application.
+[Angular Guards](https://angular.io/guide/router#milestone-5-route-guards) are interfaces used to protect routes. Certain routes should only be accessed by admins or by registered users. Guards help to modularize the authentication of the user for accessing specific routes inside of the application.
 
 ## Current Guards
 
