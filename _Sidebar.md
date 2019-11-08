@@ -7,5 +7,5 @@
 * [[Project Submission|Page: Project Submission]]
 * [[Sass and Custom Theme|Sass and Custom Theme]]
 * [[Side Nav Component|Page: Side Nav Component]]
-* [[Update Form|Page: UpdateForm]]
+* [[Project Edit|Page: UpdateForm]]
 * [[Known Issues and Bugs|Known Issues and Bugs]]
