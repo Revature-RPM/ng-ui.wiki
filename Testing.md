@@ -4,12 +4,12 @@ Tests were done using the Jasmine testing framework and the Karma test runner wh
 
 ## Angular-CLI 
 As a precondition to run a test on an angular project using Jasmine and Karma, the Angular-CLI should have already been installed. If you don’t have the Angular-CLI already installed, run the following command in your command line: 
-npm install -g @angular/CLI 
+`npm install -g @angular/CLI`
 
 
 ## How to Run Tests 
 If the Angular-CLI is already installed, navigate to the project root folder and run the following command to activate the testing mode in the project: 
-ng test 
+`ng test`
 
 
 ## Default Configuration 
@@ -25,6 +25,12 @@ Angular-CLI creates a template test file (with extension: spec.ts) for each comp
 
 
 ## Test Coverage 
+Coverage reports are provided by Karma. The reports will show you coverage across the entire application as well for an individual test suite.
+1. run `ng test` in command line.
+2. After tests run it should create a coverage folder.
+3. `cd coverage`
+4. In the coverage folder, open index.html in browser to see reports.
+
 Test coverage spans most of the application ranging from general to specific tests such as:
 * Component Creation.
      * These scenarios check to see if the necessary modules are imported as well as if the necessary services are provided.
@@ -42,3 +48,4 @@ Following are the links to some great Angular unit testing tutorials:
 1. https://angular.io/guide/testing
 2. https://www.youtube.com/watch?v=o7N5JyhvKIY  
 3. https://medium.com/frontend-fun/angular-unit-testing-jasmine-karma-step-by-step-e3376d110ab4
+4. https://codecraft.tv/courses/angular/unit-testing/jasmine-and-karma/
