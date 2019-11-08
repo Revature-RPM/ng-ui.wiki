@@ -5,6 +5,7 @@ You can reach this component by activating the sidebar and clicking on "Submit a
 
 # It is compromised by:
 
-![Edit Form](https://ibb.co/4p0rzDX)
+![Edit Form](https://ibb.co/4p0rzDX/1-pic.png)
+
 
 ProjectEditComponent is a one-page form. It is for editing previously-submitted projects. It contains no components within it. It's called when the endpoint 'project-update' is hit.
