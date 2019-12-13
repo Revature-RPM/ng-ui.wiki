@@ -32,7 +32,8 @@ Clicking on any of the notifications will route user to the project page
 
 
 
-# Notification Main Services
+# Notification Services
+Are service to handle all the requests sent and information received regarding project notifications so that components can display those notifications accurately.
 
 ### getAllNotification() 
 returns all the notifications of the specified user.
