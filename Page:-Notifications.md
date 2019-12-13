@@ -1,5 +1,3 @@
-[Draft]
-
 Notification features grants users the ability to receive and view notifications as well as set its read status.
 
 
@@ -53,3 +51,4 @@ determine if the 'load-more' div is on screen and loads next page.
 
 ### noticeCount() 
 retrieve all the notification relating to the active user and count the number of unread notification.
+
