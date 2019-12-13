@@ -15,6 +15,9 @@ Notification **Bell Icon** 🔔 provides a visual alert to tell users if project
 Upon clicking the bell icon, a drop down view will be displayed
 ![Notification Bell Dropdown](https://i.ibb.co/RzPJwvx/not1.png)
 
+**Bell icon** will display notification count and if it is count is 10 or larger it will display "9+"
+**Mark All As Read** will mark all notifications as "read"
+**See All** will route user to Notification Page
 
 # Notification Page
 Notification **Page** lets users view all their notifications with a full description
