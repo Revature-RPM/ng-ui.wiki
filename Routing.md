@@ -8,3 +8,4 @@
 * **projects/pending** ---> *ProjectsPendingApprovalPageComponent*
 * **[[submitform | Page:-Project-Submission]]** ---> *ProjectSubmissionPageComponent*
 * **[[updateform | Page: UpdateForm]]** ---> *ProjectEditComponent* 
+* **[[notifications|Page: Notifications]]** ---> *NotificationsComponent* 
