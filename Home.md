@@ -38,6 +38,7 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 * [[Side Nav Component|Page: Side Nav Component]] -- quick navigation from anywhere in the website
 * [[Testing]] -- information related to testing with the Jasmine testing framework and the test runner Karma
 * [[Update Form|Page: UpdateForm]] -- for editing previously-submitted projects
+* [[Notifications|Page: Notifications]] -- for information regarding notification related features
 
 # Current Branch to Clone
 Current version of this application can be found in the **dev** branch.
