@@ -9,6 +9,7 @@ The purpose of this project is to enable Revature trainers to submit project 2 i
 - [x] As a user, I can register, log into, and log out of an account. 
 - [x] As a user, I can view an approved project's metadata.
 - [x] As a user, I can view all approved projects.
+- [x] As a user, I can receive and view notifications as well as set its read status.
 - [x] As an authenticated user, I can view and edit my profile details.
 - [x] As an authenticated user, I can submit edit requests to a project that I submitted.
 - [x] As an authenticated user, I can view the codebase(s) of an approved project.
