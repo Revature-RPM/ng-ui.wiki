@@ -13,20 +13,16 @@ Notification Services
 Notification **Bell Icon** 🔔 provides a visual alert to tell users if projects have been updated as well as providing quick access to all notification related functionality
 
 Upon clicking the bell icon, a drop down view will be displayed
-
-<insert image here>
-
+![Notification Bell Dropdown](https://ibb.co/vZmMnw7)
 
 
 # Notification Page
 Notification **Page** lets users view all their notifications with a full description
 
-<insert image here>
-
+![Notification Page](https://ibb.co/zNYmzVc)
 
 # Notification Services
 
-<insert image here>
 
 
 Skeleton to be added:
