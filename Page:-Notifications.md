@@ -1,4 +1,4 @@
-Notification features grants users the ability to receive and view notifications as well as set its read status.
+This feature allows a user to know if they have new notifications, to view their notifications, and to route to the project a notification is connected to.
 
 
 # Notification Features
@@ -10,46 +10,40 @@ Notification features grants users the ability to receive and view notifications
 
 
 # Notification Bell Icon
-Notification **Bell Icon** 🔔 provides a visual alert to tell users if projects have been updated as well as providing quick access to all notification related functionality
+The Notification Bell Icon 🔔 provides a visual alert to tell users if projects have been updated as well as providing quick access to all notification related functionality.
 
-Upon clicking the bell icon, a drop down view of 5 latest notifications will be displayed along with timestamp and "read/unread symbol"
+The number of unread notifications is counted and displayed next to the bell and in the drop down view. If that count is greater than 9, the bell count will be set to "9+".
+
+Upon clicking the bell icon, the user sees a drop down view of all unread notifications, and up to five read notifications. The read notifications are displayed if there are less than five read notifications, and bring the total displayed notification count to five.
+Each notification item has the title of the notification, a brief description, the time since the notification was generated, and an envelope icon to indicate read/unread status. 
+
 ![Notification Bell Dropdown](https://i.ibb.co/RzPJwvx/not1.png)
 
-Clicking on any of the notifications will route user to the project page
+Clicking on any of the notifications routes user to the project page that corresponds to that notification, and if the notification is unread, sends a patch request marking that notification as read.
 
-**Bell icon** will display notification count and if it is count is 10 or larger it will display "9+"
+**Mark All As Read** marks all the unread notifications as "read", and reduce the display to the most recent five notifications.
 
-**Mark All As Read** will mark all notifications as "read"
-
-**See All** will route user to Notification Page
+**See All** routes the user to the Notification Page where they can see all their notifications.
 
 # Notification Page
-Notification **Page** lets users view all their notifications with a full description
+The Notification Page lets users view all their notifications, with each notification here displaying its title, date of creation, and a full description. These notifications are also marked with the envelope icon indication read/unread status.
 
-Clicking on any of the notifications will route user to the project page
+Clicking on any of the notifications routes user to the project page that corresponds to that notification, and if the notification is unread, sends a patch request marking that notification as read.
+
+The notifications are displayed by pagination, with the next page loaded when the user scrolls to the bottom of the screen.
 
 ![Notification Page](https://i.ibb.co/0QSnxyN/not2.png)
 
 
 
 # Notification Service
-Are service to handle all the requests sent and information received regarding project notifications so that components can display those notifications accurately.
+The Notification service provides the communication with the microservice regarding the notifications. It contains three function for receiving and sending data:
 
-### getAllNotification() 
-returns all the notifications of the specified user.
+### getAllNotification(userID) 
+Requests all unread (and potentially up to five read) notifications of the user.
 
-### getNotificationPage() 
-returns the request page of notifications regardless or read status.
+### getNotificationPage(userID, page number) 
+Requests the specified page of notifications of the user.
 
-### patchReadNotification() 
-allows users to mark their unread notification as read.
-
-### getNextPage() 
-loads the next page when the 'load-more' div moves on screen.
-
-### scroll()
-determine if the 'load-more' div is on screen and loads next page.
-
-### noticeCount() 
-retrieve all the notification relating to the active user and count the number of unread notification.
-
+### patchReadNotification(userID, notificationID) 
+Marks the given notification as read.
