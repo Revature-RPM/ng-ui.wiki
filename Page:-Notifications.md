@@ -6,7 +6,7 @@ Notification features grants users the ability to receive and view notifications
 
 * Notification Page
 
-* Notification Services
+* Notification Service
 
 
 # Notification Bell Icon
@@ -32,7 +32,7 @@ Clicking on any of the notifications will route user to the project page
 
 
 
-# Notification Services
+# Notification Service
 Are service to handle all the requests sent and information received regarding project notifications so that components can display those notifications accurately.
 
 ### getAllNotification() 
