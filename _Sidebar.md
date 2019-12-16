@@ -8,4 +8,5 @@
 * [[Sass and Custom Theme|Sass and Custom Theme]]
 * [[Side Nav Component|Page: Side Nav Component]]
 * [[Project Edit|Page: UpdateForm]]
+* [[Notifications|Page: Notifications]]
 * [[Known Issues and Bugs|Known Issues and Bugs]]
